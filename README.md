@@ -14,15 +14,15 @@ x install qemu
 
 ## Code insight
 
-Total: **2,543,851** lines of code across **8320** files in the top 5 languages.
+Total: **2,543,917** lines of code across **8321** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 1,619,456 | 231,978 | 276,368 | 4297 |
+| C | 1,619,498 | 232,005 | 276,369 | 4298 |
 | Bitbake | 419,460 | 2,773 | 39,608 | 209 |
-| CHeader | 242,604 | 110,958 | 48,739 | 2893 |
-| Python | 72,764 | 12,385 | 16,201 | 579 |
-| ReStructuredText | 50,784 | 0 | 16,521 | 342 |
+| CHeader | 242,602 | 110,957 | 48,736 | 2893 |
+| Python | 72,776 | 12,385 | 16,204 | 579 |
+| ReStructuredText | 50,797 | 0 | 16,525 | 342 |
 
 ## OpenSSF Scorecard
 
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,114 · **Forks**: 7,568 · **Open issues**: 0 · **Contributors**: 1,975
+- **Stars**: 14,121 · **Forks**: 7,585 · **Open issues**: 0 · **Contributors**: 1,977
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 135743
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 135772
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 230 |
-| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 1131 |
-| 90d | 2026-09-01 | 0 | 0 | 0 | 0 | 0 | 1909 |
-| last180d | 2026-06-03 | 0 | 0 | 0 | 0 | 0 | 4381 |
-| 360d | 2025-12-05 | 0 | 0 | 0 | 0 | 0 | 8175 |
-| last720d | 2024-12-10 | 0 | 0 | 0 | 0 | 0 | 18537 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 256 |
+| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 1160 |
+| 90d | 2026-09-02 | 0 | 0 | 0 | 0 | 0 | 1938 |
+| last180d | 2026-06-04 | 0 | 0 | 0 | 0 | 0 | 4410 |
+| 360d | 2025-12-06 | 0 | 0 | 0 | 0 | 0 | 8204 |
+| last720d | 2024-12-11 | 0 | 0 | 0 | 0 | 0 | 18517 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for qemu lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:30:17Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:03:22Z._
