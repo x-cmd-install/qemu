@@ -2,33 +2,33 @@ about:
   description: "Official QEMU mirror. Please see https://www.qemu.org/contribute/ for how to submit changes to QEMU. Pull Requests are disabled. Please only use release tarballs from the QEMU website."
   license: NOASSERTION
   homepage: http://www.qemu.org
-  head: e138ee8
+  head: f210851
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-03T00:17:49Z
+  collectedAt: 2026-12-04T02:40:09Z
 timeline:
   created: 2012-08-11
-  lastCommit: 2026-12-02
+  lastCommit: 2026-12-03
   lastVersion: 
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 14128
+  star: 14130
   watcher: 423
-  fork: 7594
+  fork: 7603
   release: 0
   contributor: 1978
   pullRequest: 0
   issue: 0
 language:
-  C: 81623287
+  C: 81623383
   C++: 11030979
   Python: 4336515
   Shell: 1208154
   Assembly: 710028
-  Meson: 628351
+  Meson: 628339
   Rust: 394788
   Haxe: 382573
   Perl: 167664
@@ -46,66 +46,66 @@ language:
   GDB: 326
   Vim Script: 220
   Emacs Lisp: 75
-totalBytes: 100880571
+totalBytes: 100880655
 recent:
   last30d:
-    since: 2026-11-03
+    since: 2026-11-04
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 301
+    commit: 303
   last60d:
-    since: 2026-10-04
+    since: 2026-10-05
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 1205
+    commit: 1207
   last90d:
-    since: 2026-09-04
+    since: 2026-09-05
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 1983
+    commit: 1985
   last180d:
-    since: 2026-06-06
+    since: 2026-06-07
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 4455
+    commit: 4457
   last360d:
-    since: 2025-12-08
+    since: 2025-12-09
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 8249
+    commit: 8251
   last720d:
-    since: 2024-12-13
+    since: 2024-12-14
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 18406
+    commit: 18299
 total:
   release: 0
   mergedPR: 0
   openPR: 0
   closedIssue: 0
   openIssue: 0
-  commit: 135819
+  commit: 135822
 ---
 path: /home/runner/.x-repo/github.com/qemu/qemu
-collectedAt: 2026-12-03T00:19:53Z
+collectedAt: 2026-12-04T02:41:42Z
 loc:
   C:
     code: 1620189
@@ -118,8 +118,8 @@ loc:
     blanks: 39608
     files: 209
   CHeader:
-    code: 242611
-    comments: 110957
+    code: 242610
+    comments: 110960
     blanks: 48737
     files: 2893
   Python:
@@ -288,8 +288,8 @@ loc:
     blanks: 1068
     files: 31
 total:
-  code: 2544731
-  comments: 386145
+  code: 2544730
+  comments: 386148
   blanks: 417449
   files: 9813
 ---
