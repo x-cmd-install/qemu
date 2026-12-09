@@ -14,11 +14,11 @@ x install qemu
 
 ## Code insight
 
-Total: **2,544,844** lines of code across **8323** files in the top 5 languages.
+Total: **2,544,832** lines of code across **8323** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 1,620,206 | 232,135 | 276,452 | 4298 |
+| C | 1,620,194 | 232,135 | 276,451 | 4298 |
 | Bitbake | 419,460 | 2,773 | 39,608 | 209 |
 | CHeader | 242,610 | 110,960 | 48,737 | 2893 |
 | Python | 72,865 | 12,418 | 16,227 | 580 |
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,158 · **Forks**: 7,631 · **Open issues**: 0 · **Contributors**: 1,978
+- **Stars**: 14,164 · **Forks**: 7,642 · **Open issues**: 0 · **Contributors**: 1,978
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 135831
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 135837
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 194 |
-| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 0 | 1055 |
-| 90d | 2026-09-09 | 0 | 0 | 0 | 0 | 0 | 1785 |
-| last180d | 2026-06-11 | 0 | 0 | 0 | 0 | 0 | 4274 |
-| 360d | 2025-12-13 | 0 | 0 | 0 | 0 | 0 | 8163 |
-| last720d | 2024-12-18 | 0 | 0 | 0 | 0 | 0 | 18173 |
+| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 0 | 197 |
+| last60d | 2026-10-10 | 0 | 0 | 0 | 0 | 0 | 1058 |
+| 90d | 2026-09-10 | 0 | 0 | 0 | 0 | 0 | 1788 |
+| last180d | 2026-06-12 | 0 | 0 | 0 | 0 | 0 | 4277 |
+| 360d | 2025-12-14 | 0 | 0 | 0 | 0 | 0 | 8166 |
+| last720d | 2024-12-19 | 0 | 0 | 0 | 0 | 0 | 18174 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for qemu lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:27:42Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:09:41Z._
