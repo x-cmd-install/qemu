@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 14,254 · **Forks**: 7,720 · **Open issues**: 0 · **Contributors**: 1,986
+- **Stars**: 14,260 · **Forks**: 7,725 · **Open issues**: 0 · **Contributors**: 1,985
 
 ## Totals (cumulative)
 
@@ -52,12 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 0 | 168 |
-| last60d | 2026-10-21 | 0 | 0 | 0 | 0 | 0 | 896 |
-| 90d | 2026-09-21 | 0 | 0 | 0 | 0 | 0 | 1616 |
-| last180d | 2026-06-23 | 0 | 0 | 0 | 0 | 0 | 4103 |
-| 360d | 2025-12-25 | 0 | 0 | 0 | 0 | 0 | 8240 |
-| last720d | 2024-12-30 | 0 | 0 | 0 | 0 | 0 | 18052 |
+| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 168 |
+| last60d | 2026-10-22 | 0 | 0 | 0 | 0 | 0 | 896 |
+| 90d | 2026-09-22 | 0 | 0 | 0 | 0 | 0 | 1616 |
+| last180d | 2026-06-24 | 0 | 0 | 0 | 0 | 0 | 4103 |
+| 360d | 2025-12-26 | 0 | 0 | 0 | 0 | 0 | 8240 |
+| last720d | 2024-12-31 | 0 | 0 | 0 | 0 | 0 | 18051 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for qemu lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:49:02Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:27:06Z._
