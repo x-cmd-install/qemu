@@ -2,38 +2,38 @@ about:
   description: "Official QEMU mirror. Please see https://www.qemu.org/contribute/ for how to submit changes to QEMU. Pull Requests are disabled. Please only use release tarballs from the QEMU website."
   license: NOASSERTION
   homepage: http://www.qemu.org
-  head: a8576ec
+  head: 38fd244
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:59:26Z
+  collectedAt: 2027-01-02T07:24:19Z
 timeline:
   created: 2012-08-11
-  lastCommit: 2026-12-29
+  lastCommit: 2027-01-01
   lastVersion: 
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 14335
+  star: 14339
   watcher: 427
   fork: 7787
   release: 0
-  contributor: 2126
+  contributor: 2131
   pullRequest: 0
   issue: 0
 language:
-  C: 82088816
-  C++: 11111779
-  Python: 4368149
-  Shell: 1208318
-  Assembly: 755551
-  Meson: 635787
+  C: 82094975
+  C++: 11111976
+  Python: 4369618
+  Shell: 1206781
+  Assembly: 758248
+  Meson: 635574
   Rust: 394829
   Haxe: 382573
   Perl: 167934
   Objective-C: 150020
-  Makefile: 72366
+  Makefile: 71920
   Pawn: 48118
   Linker Script: 32152
   SmPL: 31614
@@ -46,112 +46,112 @@ language:
   GDB: 326
   Vim Script: 220
   Emacs Lisp: 75
-totalBytes: 101513828
+totalBytes: 101522154
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 246
+    commit: 269
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 838
+    commit: 867
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 1822
+    commit: 1855
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 4259
+    commit: 4295
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 8524
+    commit: 8560
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 0
     openPR: 0
     closedIssue: 0
     openIssue: 0
-    commit: 18255
+    commit: 18294
 total:
   release: 0
   mergedPR: 0
   openPR: 0
   closedIssue: 0
   openIssue: 0
-  commit: 136422
+  commit: 136471
 ---
 path: /home/runner/.x-repo/github.com/qemu/qemu
-collectedAt: 2027-01-01T08:01:30Z
+collectedAt: 2027-01-02T07:25:52Z
 loc:
   C:
-    code: 1630086
-    comments: 233414
-    blanks: 277997
-    files: 4327
+    code: 1630202
+    comments: 233432
+    blanks: 278007
+    files: 4328
   Bitbake:
-    code: 419558
-    comments: 2773
-    blanks: 39624
+    code: 420083
+    comments: 2712
+    blanks: 39156
     files: 209
   CHeader:
-    code: 243566
-    comments: 111461
-    blanks: 48905
+    code: 243589
+    comments: 111459
+    blanks: 48908
     files: 2901
   Python:
-    code: 73458
-    comments: 12477
-    blanks: 16378
-    files: 584
+    code: 73444
+    comments: 12499
+    blanks: 16403
+    files: 587
   ReStructuredText:
-    code: 51044
+    code: 51046
     comments: 0
     blanks: 16632
     files: 344
   Json:
-    code: 42746
+    code: 42747
     comments: 0
     blanks: 1425
-    files: 279
+    files: 280
   Bash:
     code: 18236
     comments: 7996
     blanks: 5756
     files: 251
   Meson:
-    code: 16101
+    code: 16090
     comments: 921
-    blanks: 1610
+    blanks: 1609
     files: 331
   AssemblyGAS:
-    code: 14737
-    comments: 2861
-    blanks: 2771
-    files: 217
+    code: 14796
+    comments: 2889
+    blanks: 2785
+    files: 218
   Haxe:
     code: 8952
     comments: 15
@@ -168,10 +168,10 @@ loc:
     blanks: 1401
     files: 13
   Sh:
-    code: 5292
-    comments: 840
-    blanks: 676
-    files: 64
+    code: 5224
+    comments: 835
+    blanks: 668
+    files: 62
   Perl:
     code: 4888
     comments: 511
@@ -203,10 +203,10 @@ loc:
     blanks: 159
     files: 6
   Makefile:
-    code: 1413
-    comments: 397
-    blanks: 296
-    files: 114
+    code: 1406
+    comments: 393
+    blanks: 294
+    files: 113
   Happy:
     code: 872
     comments: 0
@@ -288,10 +288,10 @@ loc:
     blanks: 1072
     files: 32
 total:
-  code: 2558482
-  comments: 388639
-  blanks: 419957
-  files: 9891
+  code: 2559108
+  comments: 388635
+  blanks: 419530
+  files: 9894
 ---
 date: "2026-11-23"
 repo:
